@@ -1,0 +1,821 @@
+/* CricNova — One-Click Landing Page Styles (Home) */
+
+.oc-placeholder {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  background: #fff7e0;
+  color: #7c5200;
+  border: 1px dashed #d9a73e;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-weight: 600;
+}
+
+.oc-section {
+  padding: 36px 0;
+}
+
+.oc-section-alt {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.oc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.oc-head h2 {
+  margin: 0 0 4px;
+  font-size: clamp(21px, 2.3vw, 27px);
+  letter-spacing: -0.02em;
+  color: var(--emerald-dark);
+}
+
+.oc-head p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* =========================================================
+   ONE-CLICK ABOVE-THE-FOLD HERO
+   ========================================================= */
+.oc-hero-wrap {
+  padding: 16px 0 22px;
+}
+
+.oc-hero {
+  background: linear-gradient(135deg, #08231a 0%, #0f3d2e 56%, #185741 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 30px 34px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 30px;
+  align-items: center;
+  box-shadow: 0 14px 36px rgba(9, 39, 29, 0.14);
+}
+
+.oc-hero-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.oc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: #f4c65d;
+  margin-bottom: 8px;
+}
+
+.oc-hero h1 {
+  margin: 0 0 12px;
+  font-size: clamp(34px, 4.3vw, 52px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.oc-triples {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.56;
+  color: #e2efe8;
+  max-width: 56ch;
+}
+
+.oc-triples strong {
+  color: #ffffff;
+}
+
+.oc-hero .oc-placeholder {
+  background: rgba(255, 247, 224, 0.14);
+  color: #ffe5a3;
+  border-color: rgba(244, 185, 66, 0.65);
+}
+
+/* One-Click Attribute & N-Gram Chips with Hover Reveal */
+.oc-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.oc-chip-item {
+  position: relative;
+}
+
+.oc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f3faf6;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+}
+
+.oc-chip:hover,
+.oc-chip:focus-visible {
+  background: rgba(244, 185, 66, 0.22);
+  border-color: #f4b942;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.oc-chip-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f4c65d;
+  flex-shrink: 0;
+}
+
+.oc-popover {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 9px);
+  width: 245px;
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--emerald);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  box-shadow: var(--shadow-lg);
+  z-index: 40;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(5px);
+  transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
+}
+
+.oc-chip-item:hover .oc-popover,
+.oc-chip-item:focus-within .oc-popover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.oc-popover strong {
+  display: block;
+  font-size: 12.5px;
+  color: var(--emerald-dark);
+  margin-bottom: 3px;
+}
+
+.oc-popover span {
+  display: block;
+  font-size: 11.8px;
+  line-height: 1.42;
+  color: var(--text-muted);
+}
+
+.oc-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.oc-btn-primary {
+  background: #f4b942;
+  color: #08231a;
+  border: 1.5px solid #f4b942;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+  transition: background 0.14s ease, transform 0.14s ease;
+}
+
+.oc-btn-primary:hover {
+  background: #ffd06b;
+  border-color: #ffd06b;
+  transform: translateY(-1px);
+}
+
+.oc-btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.36);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.oc-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Right Side: 2x3 One-Click Action Matrix (Zero Form Friction!) */
+.oc-launchpad {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.oc-launch-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #cce0d5;
+  margin-bottom: 10px;
+}
+
+.oc-launch-label span:last-child {
+  color: #f4c65d;
+}
+
+.oc-launch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.oc-tile {
+  background: #ffffff;
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 14px 14px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1.5px solid transparent;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.oc-tile:hover {
+  transform: translateY(-2px);
+  border-color: #f4b942;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.oc-tile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.oc-tile-tag {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--emerald);
+  background: var(--emerald-soft);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.oc-tile-tag-hot {
+  color: #ffffff;
+  background: #c43025;
+}
+
+.oc-tile-arrow {
+  color: var(--crimson);
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.oc-tile strong {
+  font-size: 15px;
+  color: var(--emerald-dark);
+  line-height: 1.2;
+}
+
+.oc-tile small {
+  font-size: 11.8px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* =========================================================
+   COMPACT 4x3 ONE-CLICK CATEGORY GRID
+   ========================================================= */
+.oc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.oc-tab {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.oc-tab.is-active,
+.oc-tab:hover {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.oc-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.oc-cat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.14s ease, transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.oc-cat:hover,
+.oc-cat:focus-within {
+  border-color: var(--emerald);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.oc-cat[hidden] {
+  display: none;
+}
+
+.oc-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-sm);
+  border: 1.5px dashed #bfd0c6;
+  background: linear-gradient(145deg, #f2f6f4 0%, #e6eee9 100%);
+  color: var(--emerald);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-align: center;
+  padding: 8px;
+}
+
+.oc-img svg {
+  width: 22px;
+  height: 22px;
+  opacity: 0.85;
+}
+
+.oc-img span {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--emerald-dark);
+}
+
+.oc-img code {
+  font-size: 9.5px;
+  color: var(--text-subtle);
+}
+
+.oc-cat-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--emerald-dark);
+}
+
+.oc-cat-title a:hover {
+  color: var(--crimson);
+}
+
+.oc-cat-desc {
+  margin: 0;
+  font-size: 12.6px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.oc-cat-hover {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.18s ease, opacity 0.18s ease;
+}
+
+.oc-cat:hover .oc-cat-hover,
+.oc-cat:focus-within .oc-cat-hover {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.oc-cat-hover-in {
+  overflow: hidden;
+}
+
+.oc-cat-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.oc-cat-links a {
+  font-size: 11.2px;
+  font-weight: 600;
+  color: var(--emerald-dark);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 3px 7px;
+  border-radius: 4px;
+}
+
+.oc-cat-links a:hover {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+}
+
+.oc-cat-cta {
+  margin-top: auto;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--crimson);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.oc-cat-cta:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   ONE-CLICK PLAYING LEVEL CARDS
+   ========================================================= */
+.oc-levels {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.oc-level {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.14s ease, transform 0.14s ease, background 0.14s ease;
+}
+
+.oc-level:hover {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  transform: translateY(-2px);
+}
+
+.oc-level-kicker {
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--emerald);
+}
+
+.oc-level h3 {
+  margin: 0;
+  font-size: 16.5px;
+  color: var(--emerald-dark);
+}
+
+.oc-level-lead {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.42;
+  color: var(--text);
+}
+
+.oc-pillar-intro {
+  margin: 0 0 18px;
+  font-size: 14.5px;
+  color: var(--text-muted);
+  max-width: 72ch;
+}
+
+.oc-level ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 12.8px;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.oc-level-foot {
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--crimson);
+}
+
+/* =========================================================
+   ONE-CLICK BRAND STRIP
+   ========================================================= */
+.oc-brands {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.oc-brand {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: border-color 0.14s ease, transform 0.14s ease;
+}
+
+.oc-brand:hover {
+  border-color: var(--emerald);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.oc-brand-logo {
+  width: 100%;
+  height: 36px;
+  border-radius: 4px;
+  border: 1px dashed #c4d0c9;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-subtle);
+  text-transform: uppercase;
+}
+
+.oc-brand strong {
+  font-size: 13px;
+  color: var(--emerald-dark);
+}
+
+/* =========================================================
+   COMPACT 3-PILLAR ACTION & TRUST STRIP
+   ========================================================= */
+.oc-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.oc-pillar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oc-pillar h3 {
+  margin: 0;
+  font-size: 17px;
+  color: var(--emerald-dark);
+}
+
+.oc-pillar p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.oc-pillar ul {
+  margin: 0;
+  padding-left: 17px;
+  font-size: 13px;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.oc-pillar a {
+  color: var(--emerald);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.oc-pillar-cta {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--emerald-soft);
+  color: var(--emerald-dark) !important;
+  text-decoration: none !important;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid #c5dbcf;
+}
+
+.oc-pillar-cta:hover {
+  background: var(--emerald);
+  color: #ffffff !important;
+}
+
+/* Compact FAQ */
+.oc-faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.oc-faq {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.oc-faq summary {
+  list-style: none;
+  padding: 13px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--emerald-dark);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.oc-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.oc-faq summary::after {
+  content: "+";
+  font-size: 18px;
+  color: var(--crimson);
+  flex-shrink: 0;
+}
+
+.oc-faq[open] summary::after {
+  content: "−";
+}
+
+.oc-faq-body {
+  padding: 10px 16px 14px;
+  border-top: 1px solid var(--border);
+  font-size: 13.2px;
+  color: var(--text-muted);
+}
+
+.oc-faq-body a {
+  color: var(--emerald);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Bottom One-Click CTA Strip */
+.oc-final-cta {
+  background: var(--emerald);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.oc-final-cta h2 {
+  margin: 0 0 4px;
+  font-size: clamp(20px, 2.4vw, 26px);
+  color: #ffffff;
+}
+
+.oc-final-cta p {
+  margin: 0;
+  font-size: 14px;
+  color: #d8e7df;
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .oc-hero {
+    grid-template-columns: 1fr;
+    padding: 26px 24px;
+  }
+
+  .oc-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .oc-levels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .oc-brands {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .oc-pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .oc-section {
+    padding: 28px 0;
+  }
+
+  .oc-hero {
+    padding: 22px 18px;
+  }
+
+  .oc-launch-grid,
+  .oc-cat-grid,
+  .oc-levels,
+  .oc-faq-list {
+    grid-template-columns: 1fr;
+  }
+
+  .oc-brands {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .oc-cat-hover {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+
+  .oc-popover {
+    width: min(240px, 80vw);
+  }
+}

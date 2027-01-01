@@ -1,0 +1,31 @@
+# CricNova — Article-Writing & Algorithmic Authorship SOP
+
+Saved from project instructions. Based on Koray Tugberk Gubur’s semantic SEO and algorithmic authorship framework (used as practical editorial guidance, not a guaranteed ranking factor).
+
+## 1. Research and Brief
+- [ ] Identify the likely primary intent, central entity, audience, locale and one macro-context from the keyword and supplied context. If browsing is available, examine current search results and relevant sources to identify common and distinct user questions, entities, attributes, answer formats and gaps. Do not copy competitor language. Cite sources. If browsing is unavailable, label the brief provisional and do not imply a live SERP review occurred.
+- [ ] Map the central entity and relevant related entities to their attributes and verified values. Prioritize attributes that matter most to the query and audience, followed by useful variations, comparisons, examples and adjacent needs. Connect entities with clear subject–predicate–object relationships; do not merely list keywords. Define unfamiliar terms when necessary to understand the article.
+- [ ] Choose whether the intent deserves this article or a section in an existing page. Avoid creating multiple near-duplicate articles. Identify related internal pages if supplied; otherwise suggest topics and mark their URLs `[internal link needed]`.
+- [ ] Build a content brief: main question and direct answer; ordered subquestions and attributes; evidence required; relevant list, table, diagram or tool; related links; and what is not known. Keep the main context and supporting topics distinct. Do not ask for optional inputs before proceeding; use clearly marked placeholders where essential facts are missing.
+
+## 2. Algorithmic Authorship and Writing
+- [ ] Write a descriptive title tag, meta description, suggested slug and one H1. Use a logical H2/H3 hierarchy without skipped levels. Headings should accurately describe their sections and reflect real user questions where natural, not a forced keyword pattern.
+- [ ] Answer the main question early. Under each question heading, give a direct, self-contained answer first, then explain with evidence, relevant examples and necessary qualifications. A concise answer of roughly 40 words can be a useful editing target where appropriate, not a strict requirement. Match the answer format to the question: definition, ordered steps, list, comparison or table.
+- [ ] Cover the important entity attributes and relationships in a coherent sequence: primary context first, then details and related subtopics. Use contextual bridges between sections and keep each paragraph focused. Near-duplicate intents can be sections; genuinely distinct topics may be linked as separate pages.
+- [ ] Use precise domain vocabulary, clear subjects and appropriate verbs. Start sentences and paragraphs with the useful information where natural. Prefer short, readable sentences; remove empty transitions, rhetorical filler, irrelevant analogies and repetition. Use parallel grammar in lists, introduce their items and explain examples. Bold useful answers sparingly, not keywords for their own sake.
+- [ ] Be specific only when evidence supports specificity. Use verified numbers, units and dates rather than vague claims, and cite them. Preserve uncertainty and conditions when warranted. Never invent statistics, quotations, sources, first-hand experience, author credentials, examples presented as real, or business facts. Label an illustrative example as hypothetical.
+- [ ] Make the article genuinely useful and original: explain why facts matter, include appropriate practical examples and limitations, and acknowledge conflicting or changing evidence. Use supplied expert experience only when real. Do not claim the article was reviewed by an expert unless that review actually occurred.
+
+## 3. Visual Semantics
+- [ ] Plan the page as functional sections, not a wall of text. Make the element that fulfills the main task prominent: a direct answer for a definition, steps for a how-to, a comparison table for a comparison, or a working tool only if the task calls for one. Keep navigation and boilerplate from interrupting the main content. Use visible hierarchy, spacing and clear boundaries between contexts.
+- [ ] Specify the location, purpose and content of each useful visual, diagram, table or list. Describe the main subject and relevant contextual elements. Provide suggested alt text that accurately describes the actual image in context; decorative images use empty alt. Do not fabricate an image, dataset or chart. Include captions or source attribution where needed.
+- [ ] Suggest contextual internal links with descriptive anchors and relevant external citations near supported claims. Use supplied URLs only for internal pages; mark unresolved links. Recommend appropriate Article or other structured data only if it reflects the visible, verified page; validate against current documentation and do not promise rich results.
+
+## 4. Final Quality Check
+- [ ] Verify that the article satisfies the primary query and relevant follow-up needs; headings match their answers; entities, attributes and values are clear; paragraphs and links flow; no important fact is unsupported; and visuals help the task. Check for duplicated sections, invented facts, outdated claims, inaccessible sources, misleading certainty, unnecessary keyword repetition and irrelevant material.
+- [ ] Note mobile readability, accessible headings and images, image performance, canonical/indexability and structured-data checks as implementation tasks. Do not claim to have tested a page that has not been built. Mark each check `pass`, `needs verification`, or `not applicable`.
+
+## Framework References
+- Koray Tugberk Gubur, "Importance of Entity, Attribute, Value (EAV) Architecture for SEO" (https://www.holisticseo.digital/seo-research-study/entity-attribute-value)
+- Koray Tugberk Gubur, "Visual semantics: The missing piece of topical authority" (https://searchengineland.com/visual-semantics-topical-authority-482254)
+- Md Rokonuzzaman, "Semantic Content Writing Rules for Algorithmic Authorship" (https://rokonz.com/resources/semantic-content-writing-rules) (secondary compilation)

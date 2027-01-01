@@ -1,0 +1,24 @@
+# CricNova — Commercial Landing-Page SOP
+
+Saved from project instructions. Practical semantic SEO, conversion copywriting, and visual-semantics checklist for commercial landing pages (adapted to intent, not treated as a ranking guarantee).
+
+## 1. Research and Page Decision
+- [ ] Determine the primary entity, user task, commercial intent, audience and likely locale from the inputs. State any inference briefly. If browsing is available, examine current results and relevant competing pages for intent, formats, questions, entities, attributes and useful components; cite the pages used. Do not copy their wording. If browsing is unavailable, say so and use a provisional brief.
+- [ ] Define one primary macro-context and purpose for each page. Map the central entity to its relevant attributes and verified values, related entities, and the questions a visitor needs answered before acting. Prioritize the most important attributes and adjacent needs. Distinguish core content from supporting content.
+- [ ] Create separate pages only for genuinely distinct intent, entity or audience needs; place close variations in sections on the same page. Avoid overlapping or duplicate pages. If more than one page is warranted, first show a short page-to-intent map and then produce each full page. Otherwise produce one full page.
+
+## 2. Structure and Copy
+- [ ] Give each page a descriptive title tag, meta description, suggested URL slug, a single H1 and a clear value proposition. Make the main offer and intended action obvious near the top. Match the heading and copy to the page’s actual purpose.
+- [ ] Write complete, specific copy in logical H2/H3 order. Cover the offer, who it is for, relevant features and benefits, how it works, decision criteria, objections, and next step as appropriate to the query. Answer meaningful questions directly beneath their headings before expanding with evidence, examples, lists or a comparison table where useful. Use question headings where natural; do not force every heading into a question.
+- [ ] Connect entities and their attributes explicitly. Use concise sentences, informative first words, clear subjects and appropriate verbs. Keep paragraphs focused, bridge related sections and remove filler, repetition and unsupported superlatives. Use parallel wording in lists. Use exact numbers only when verified; preserve genuine uncertainty rather than stating an unverified claim as certain.
+- [ ] Suggest contextual internal links to relevant existing pages using descriptive anchors. If URLs are not supplied, mark them `[internal link needed]` rather than inventing them. Include a short, relevant FAQ only where it helps the decision and is not repetitive.
+
+## 3. Visual Semantics and Conversion
+- [ ] Provide a section-by-section layout blueprint with each component’s purpose and order. Make the component that satisfies the main task prominent in the main content: for example, an offer and CTA for a service, a product selector for a product query, or a calculator when calculation is the task. Do not add a calculator merely as decoration.
+- [ ] Place the H1, concise offer, primary CTA and relevant supporting visual together in the hero. Use scannable headings, spacing, typography and distinct section boundaries to make hierarchy clear. Put supporting proof, comparison, process, FAQs and secondary actions where they help a decision. Avoid boilerplate, intrusive elements or unrelated visuals that obscure the main content.
+- [ ] For each proposed image or diagram, specify the section, purpose, subject, contextual elements and suggested descriptive alt text. Alt text must describe the actual image and its purpose, not be keyword stuffing; use empty alt for decorative images. Do not pretend an image exists or that an unverified result is demonstrated.
+- [ ] Choose a clear primary CTA that matches the visitor’s intent. Use supplied proof and offer details only. Leave placeholders such as `[approved price]`, `[verified testimonial]`, `[contact URL]` or `[service area]` where facts are missing. Do not invent certifications, guarantees, addresses, reviews, claims, statistics or client results.
+
+## 4. Technical and Quality Check
+- [ ] Recommend only appropriate structured-data types and properties that match visible, verified page content; validate against current Google and Schema.org documentation. Do not imply rich results are guaranteed. Note canonical, indexability, mobile readability, accessibility, image performance and link checks for implementation; do not claim these were tested.
+- [ ] Check intent, entity-attribute coverage, order, direct answers, heading hierarchy, factual support, links, layout, CTA and consistency. Cite reliable sources for factual claims, with accessible URLs when research is available. Flag facts needing verification and use placeholders instead of fabricating. Keep qualifications when evidence is uncertain.

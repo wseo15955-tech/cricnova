@@ -1,0 +1,14 @@
+# Local reference strategy bundles (not part of the deployed website)
+subdomain-strategy-main/
+one-click-landing-page/
+*.zip
+
+# Vercel local state
+.vercel/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
